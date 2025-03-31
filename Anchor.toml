@@ -1,0 +1,32 @@
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+Token-program = "CaEQURLSAnZD86RuHYiM9eSYhD1yfwvMSq8SJ5YfXGr2"
+basic-realloc = "2SHZH23eUenw5AQ4jn8XrpUUCMUTRvQDqgVdoGjCfFbj"
+check_token_account_balance = "FHa55TJGReYnqK6A4sBv4NJgUGxris9Eqz2SRXf2vMo6"
+find_ata = "7sYeHUw43hndFkXVRst4f1JSeSN6c8LbVAuEUUQQbmGc"
+hello_print = "HDzrV1MLtQ7aYwu92YYQFzUf895GoFsJyUmhKZTnrifq"
+init_and_up_pda = "CCBuSWEq4X6dyNj8gdYRQoLHcJcPMwwsJLWCTm2VxQCE"
+mint_token_with_pda_ex = "DQXZJFUL5Qx9cp64y2E6FcN69GKzTsPNgm2DF7oDAatR"
+mint_tokens_ex = "5Pz1tztFPZj8cxoFjQWcfZna5vqaeoRbhr1Gnnij5VKE"
+parking-system = "AwLgXqHkTkX44asSoSZFiFKoX1fQyZnFVJM3d5STHkTb"
+parking_system_sol = "5hUMUFkkYtU3dicSkht14EG37dtVj9vipNwynVUGk7Xp"
+processing_instructions = "EP52HGs4XxdAg88BPubVHtUVLNetoAY6HZragsG2uhUr"
+repository_layout = "BqtY35s7kucaozRShn1JCTPwLxxbED3owvvGjmQQEMRM"
+transfer-sol = "AuYJrJr8z9v9DWAZHUPJzdeWivSHZHH2xoDSYRnP6u8s"
+transfer_token_ex = "Fa5ciPefAcmpeizQK1CiSzmxvyYRsGDBnn6LSgGY7L7c"
+transfer_token_with_pda_ex = "FUZzFQqZDdbytWugZ8xcXbZh9MVjFwDQoPSuBZvaGd6q"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
