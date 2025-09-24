@@ -11,6 +11,7 @@ pub mod basic_realloc {
         Ok(())
     }
 
+    // Updated to take a String input
     pub fn update(ctx: Context<Update>, input: String) -> Result<()> {
         ctx.accounts.message_account.message = input;
         Ok(())
